@@ -4,7 +4,7 @@
 Installation
 ************
 
-Note that EPyT-Control supports Python 3.10 - 3.14
+Note that EPyT-Control supports Python 3.10 - 3.15
 
 .. note::
 
